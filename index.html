@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HK安全接入 · 内部安装</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#16181d; --ink2:#5b6270;
+    --line:#e3e6ec; --brand:#1f5eff; --warn-bg:#fff8e6; --warn-line:#f0d9a0; --warn-ink:#7a5b12;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1115; --card:#171a21; --ink:#f2f4f8; --ink2:#9aa3b2;
+           --line:#262b35; --brand:#5b8cff; --warn-bg:#2a2317; --warn-line:#4a3d1e; --warn-ink:#e3c98a; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+       -webkit-font-smoothing:antialiased;padding:24px 16px 48px;}
+  .wrap{max-width:520px;margin:0 auto}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-bottom:16px}
+  h1{font-size:20px;margin:0 0 6px;letter-spacing:.2px}
+  .sub{color:var(--ink2);font-size:14px;margin:0}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .tag{font-size:12px;padding:3px 9px;border-radius:999px;background:rgba(31,94,255,.1);color:var(--brand);border:1px solid rgba(31,94,255,.22)}
+  .install{display:block;text-align:center;background:var(--brand);color:#fff;text-decoration:none;
+           font-size:17px;font-weight:600;padding:15px;border-radius:12px;margin:18px 0 10px}
+  .install:active{opacity:.85}
+  .hint{font-size:13px;color:var(--ink2);text-align:center;margin:0}
+  .qr{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:6px}
+  .qr img{width:208px;height:208px;background:#fff;border-radius:12px;padding:8px;border:1px solid var(--line)}
+  ol{margin:8px 0 0;padding-left:22px}
+  ol li{margin:7px 0}
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);
+        border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}
+  .kv{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+  .kv td{padding:7px 0;border-bottom:1px solid var(--line);color:var(--ink2)}
+  .kv td:last-child{color:var(--ink);text-align:right}
+  .kv tr:last-child td{border-bottom:none}
+  h2{font-size:15px;margin:0 0 6px}
+  footer{color:var(--ink2);font-size:12px;text-align:center;margin-top:22px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <h1>HK 安全接入</h1>
+    <p class="sub">梦百合家居科技股份有限公司 · 内部应用</p>
+    <div class="meta">
+      <span class="tag">版本 1.0.14</span>
+      <span class="tag">Build 14</span>
+      <span class="tag">更新 2026-12-08</span>
+    </div>
+
+    <a class="install" id="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Ffigg783.github.io%2Fztna-install%2Fmanifest.plist">安装到 iPhone</a>
+    <p class="hint">按钮需在 Safari 中打开才有效</p>
+
+    <div class="warn">
+      <strong>仅限已登记设备。</strong>本包为内部 Ad Hoc 分发，只有 UDID 已在苹果开发者后台登记的 iPhone / iPad 才能安装。若提示「无法安装」，说明本机尚未登记，请联系 IT 提交设备 UDID。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>扫码安装</h2>
+    <div class="qr">
+      <img src="qr.png" alt="安装页二维码">
+      <p class="hint">用<strong>系统相机</strong>扫码，不要用微信扫</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>安装步骤</h2>
+    <ol>
+      <li>用 iPhone 的<strong>相机</strong>扫描上方二维码</li>
+      <li>在弹出的横幅上点一下，选择用 <strong>Safari</strong> 打开</li>
+      <li>回到本页，点<strong>「安装到 iPhone」</strong></li>
+      <li>系统弹窗点「安装」→ 返回桌面等待图标出现（约 10 秒）</li>
+      <li>打开 App，填写服务器地址与账号后连接</li>
+    </ol>
+    <div class="warn">
+      微信 / QQ 内置浏览器不支持直接安装，必须在 Safari 里完成。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>应用信息</h2>
+    <table class="kv">
+      <tr><td>应用名称</td><td>HK安全接入</td></tr>
+      <tr><td>Bundle ID</td><td>com.ztpms.ztna</td></tr>
+      <tr><td>包体大小</td><td>1.0 MB</td></tr>
+      <tr><td>签发方式</td><td>Ad Hoc（内部分发）</td></tr>
+      <tr><td>描述文件到期</td><td>2027-11-12</td></tr>
+      <tr><td>移动应用备案号</td><td>苏ICP备13014367号-15A</td></tr>
+      <tr><td>服务器</td><td>vpn.mlily.com（网关 64320）</td></tr>
+    </table>
+  </div>
+
+  <footer>
+    梦百合家居科技股份有限公司 · 仅限内部使用<br>
+    安装问题请联系 IT 运维
+  </footer>
+
+</div>
+</body>
+</html>
