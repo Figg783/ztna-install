@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HK安全接入 隐私政策</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1f2328; --muted:#57606a; --line:#d8dee4;
+    --accent:#0b6b5f; --soft:#f4f7f6; --warn:#8a5a00; --warnbg:#fff8e6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1417; --fg:#e6edf3; --muted:#9aa7b0; --line:#2a3238;
+      --accent:#4fd1b8; --soft:#161d21; --warn:#e3b341; --warnbg:#241d0a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:32px 20px 72px; background:var(--bg); color:var(--fg);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  main{max-width:780px;margin:0 auto}
+  h1{font-size:26px;line-height:1.35;margin:0 0 6px;letter-spacing:.2px}
+  h2{font-size:19px;margin:38px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 6px}
+  p,li{margin:8px 0}
+  ul,ol{padding-left:22px}
+  .meta{color:var(--muted);font-size:13.5px;margin:0 0 4px}
+  .lede{background:var(--soft);border-radius:10px;padding:14px 16px;margin:22px 0 0;font-size:15px}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--soft);font-weight:600;white-space:nowrap}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;background:var(--soft);padding:1px 5px;border-radius:4px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+  .callout{background:var(--warnbg);color:var(--warn);border-left:3px solid var(--warn);border-radius:0 8px 8px 0;padding:10px 14px;margin:14px 0;font-size:14.5px}
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+
+<h1>HK安全接入 隐私政策</h1>
+<p class="meta">生效日期：2026 年 12 月 8 日　|　版本：1.0　|　移动应用备案号：苏ICP备13014367号-15A</p>
+
+<p class="lede">
+  <strong>这份政策说明什么：</strong>HK安全接入是梦百合家居科技股份有限公司（以下称"我们"）面向本单位员工及经授权的合作方人员提供的企业内网安全接入工具。它不是面向公众的产品，不能自行注册使用，账号由本单位管理员统一开通。<br>
+  我们只处理为完成身份认证与建立加密隧道所必需的信息，<strong>不收集通讯录、短信、照片、位置、通话记录，不含任何广告或第三方统计组件，不做用户画像，不向第三方出售或共享个人信息</strong>。
+</p>
+
+<h2>一、适用范围</h2>
+<p>本政策适用于 HK安全接入 的 iOS 客户端（Bundle ID：<code>com.ztpms.ztna</code>）、Android 客户端（包名：<code>com.ztpms.ztna</code>）以及 Windows 桌面客户端。</p>
+<p>我们不面向未成年人提供服务。本服务仅限具有完全民事行为能力的在职员工及经授权的合作方人员使用。</p>
+
+<h2>二、我们处理哪些信息</h2>
+
+<h3>2.1 账号与身份信息</h3>
+<table>
+  <tr><th>信息项</th><th>内容</th><th>来源</th></tr>
+  <tr><td>账号标识</td><td>登录用户名、姓名、所属部门、角色权限</td><td>由本单位管理员在管理控制台创建或从企业目录同步</td></tr>
+  <tr><td>认证凭据</td><td>登录口令（仅以加盐 <code>scrypt</code> 哈希形式存储，不可逆推明文，我们无法查看你的原始口令）</td><td>由你本人首次设置或管理员下发</td></tr>
+  <tr><td>认证记录</td><td>最近登录时间、连续失败次数、账号状态</td><td>登录过程中自动产生</td></tr>
+</table>
+
+<h3>2.2 终端与设备信息</h3>
+<table>
+  <tr><th>信息项</th><th>内容</th><th>用途</th></tr>
+  <tr><td>终端标识</td><td>客户端首次运行时生成的一串随机标识（形如 <code>EP-XXXXXXXX-XXXX</code>），用于区分不同设备</td><td>设备准入审批、免登录凭据绑定、审计追溯</td></tr>
+  <tr><td>设备名称</td><td>设备型号或你自定义的设备别名</td><td>便于你在"我的终端"中辨认设备</td></tr>
+  <tr><td>系统与版本</td><td>操作系统类型与版本号、客户端版本号</td><td>兼容性判断与故障排查</td></tr>
+  <tr><td>设备凭据</td><td>勾选"记住此设备"后签发的免登录凭据（仅存储哈希值、签发与最近使用时间、最近使用 IP）</td><td>免去重复输入账号口令</td></tr>
+</table>
+<div class="callout">
+  <strong>关于设备指纹：</strong>终端标识由客户端本地随机生成并保存在本机，<strong>不由硬件序列号、IMEI、IDFA、广告标识符推导</strong>，卸载重装后会变化。我们不读取你的通讯录、短信、相册、麦克风、摄像头、精确位置。
+</div>
+
+<h3>2.3 网络与连接信息</h3>
+<table>
+  <tr><th>信息项</th><th>内容</th><th>用途</th></tr>
+  <tr><td>客户端 IP</td><td>你建立连接时使用的公网 IP 地址</td><td>安全审计、异常来源识别</td></tr>
+  <tr><td>虚拟 IP</td><td>由网关分配给你的内网虚拟地址</td><td>隧道转发与访问控制</td></tr>
+  <tr><td>隧道记录</td><td>连接与断开时间、协议类型（TCP/UDP）、上下行字节数、分配的资源、连接结果与断开原因</td><td>故障定位、容量与合规审计</td></tr>
+  <tr><td>会话信息</td><td>会话标识、创建时间、最后活跃时间</td><td>维持登录状态、空闲超时回收</td></tr>
+  <tr><td>浏览器标识</td><td>User-Agent（仅当你使用 Web 管理控制台时记录）</td><td>安全审计</td></tr>
+</table>
+
+<h3>2.4 我们不收集的信息</h3>
+<ul>
+  <li>隧道内传输的具体业务内容（我们只记录字节数与连接元数据，不解析、不存储你访问的网页内容、文件内容或聊天内容）</li>
+  <li>通讯录、短信、通话记录、相册、日历</li>
+  <li>精确或粗略地理位置</li>
+  <li>剪贴板内容、键盘输入内容</li>
+  <li>广告标识符（IDFA / OAID）、应用安装列表</li>
+  <li>生物识别信息</li>
+</ul>
+
+<h2>三、我们如何使用这些信息</h2>
+<ol>
+  <li><strong>身份认证与访问控制</strong>——验证你的身份，判断你是否有权访问所申请的内网资源。</li>
+  <li><strong>建立和维护加密隧道</strong>——分配虚拟 IP，转发你发起的网络请求。</li>
+  <li><strong>设备准入管理</strong>——新设备首次接入需经管理员审批（或按账号策略自动通过），防止账号被盗用。</li>
+  <li><strong>安全审计与事件追溯</strong>——记录连接与操作日志，用于排查安全事件、满足网络安全等级保护与《网络安全法》第二十一条的日志留存要求。</li>
+  <li><strong>服务运维</strong>——定位连接失败、性能异常等问题。</li>
+</ol>
+<p>我们<strong>不会</strong>将上述信息用于广告投放、用户画像、信用评估、大数据分析或任何与本服务无关的目的。</p>
+
+<h2>四、存储地点与保存期限</h2>
+<p><strong>存储地点：</strong>全部数据存储于中华人民共和国境内的本单位自建服务器，不出境传输。</p>
+<table>
+  <tr><th>数据类别</th><th>保存期限</th></tr>
+  <tr><td>隧道连接日志</td><td>服务端滚动保留最近 300 条连接记录，新记录写入后最早的记录被覆盖（按日常使用频率约为数天至数周）</td></tr>
+  <tr><td>操作审计日志</td><td>追加保存，用于安全审计，按本单位日志管理制度定期归档与清理</td></tr>
+  <tr><td>登录会话</td><td>空闲超过 8 小时自动失效；登录票据最长有效 7 天</td></tr>
+  <tr><td>设备免登录凭据</td><td>至你主动退出登录、管理员吊销或设备被移除时失效</td></tr>
+  <tr><td>账号信息</td><td>至账号被管理员停用或删除；离职、合作终止后由管理员在合理期限内清理</td></tr>
+</table>
+<p>超过保存期限的信息将被删除或匿名化处理。</p>
+
+<h2>五、共享、委托处理与对外提供</h2>
+<p><strong>我们不共享、不出售、不向任何第三方提供你的个人信息</strong>，以下情形除外：</p>
+<ul>
+  <li><strong>取得你的单独同意</strong>时；</li>
+  <li><strong>法律法规要求</strong>——依据法律程序，应国家安全机关、公安机关、检察机关等有权机关依法提出的要求提供；</li>
+  <li><strong>本单位内部管理</strong>——你的账号、终端与连接记录对本单位授权的 IT 管理员可见，这是企业内网管理的必要组成部分。</li>
+</ul>
+<p>本应用<strong>未集成</strong>任何第三方统计分析、崩溃上报、广告、推送或社交分享 SDK。</p>
+
+<h2>六、我们如何保护信息</h2>
+<ul>
+  <li><strong>传输安全</strong>：Web 管理控制台经 HTTPS（TLS）加密传输；客户端与网关之间的隧道数据采用 X25519 密钥协商派生会话密钥，并以 AEAD 认证加密方式传输，防止窃听与篡改。</li>
+  <li><strong>存储安全</strong>：账号口令仅以加盐 <code>scrypt</code> 哈希保存；设备免登录凭据仅保存哈希值；数据库文件仅服务器本地可读，不对公网开放。</li>
+  <li><strong>访问控制</strong>：管理控制台不对公网开放，仅限内网访问；管理员操作全部留痕。</li>
+  <li><strong>最小化</strong>：只采集完成认证与隧道转发所必需的字段，不额外采集业务内容。</li>
+</ul>
+<p>尽管我们采取了上述措施，互联网环境不存在绝对安全。若发生个人信息安全事件，我们将按法律要求及时告知你并向监管部门报告。</p>
+
+<h2>七、你的权利</h2>
+<p>依据《中华人民共和国个人信息保护法》，你对自己的个人信息享有以下权利：</p>
+<ul>
+  <li><strong>查阅、复制</strong>：在客户端"设置"中查看本机标识、设备名称、当前隧道状态；完整记录可向管理员申请导出。</li>
+  <li><strong>更正</strong>：设备名称、显示姓名等信息有误时，可在客户端修改或联系管理员更正。</li>
+  <li><strong>删除</strong>：可随时在客户端解除设备绑定、退出登录以吊销免登录凭据；其余记录的删除请求请通过下方联系方式提出。</li>
+  <li><strong>撤回同意</strong>：你可以在系统设置中关闭通知权限，或停止使用并卸载本应用。撤回同意不影响此前基于同意已进行的处理。</li>
+  <li><strong>注销账号</strong>：本服务账号由单位统一管理，注销请求请向本单位 IT 管理员或下方联系方式提出，我们将在核验身份后 15 个工作日内处理。</li>
+  <li><strong>解释说明</strong>：有权要求我们对个人信息处理规则作出解释。</li>
+</ul>
+<p>我们将在收到你的请求并核验身份后 <strong>15 个工作日</strong>内答复。</p>
+
+<h2>八、权限说明</h2>
+<table>
+  <tr><th>平台</th><th>权限</th><th>用途</th></tr>
+  <tr><td>iOS</td><td>本地网络</td><td>与接入网关通信、建立隧道。拒绝后无法连接内网。</td></tr>
+  <tr><td>iOS</td><td>VPN 配置（Network Extension）</td><td>系统级隧道接管，首次连接时由系统弹窗确认。</td></tr>
+  <tr><td>iOS</td><td>通知</td><td>连接状态变化提醒（可选，可随时关闭）。</td></tr>
+  <tr><td>Android</td><td>网络访问、网络状态</td><td>与接入网关通信、判断网络可用性。</td></tr>
+  <tr><td>Android</td><td>前台服务</td><td>保持隧道在后台稳定运行，通知栏常驻提示。</td></tr>
+  <tr><td>Android</td><td>通知</td><td>显示隧道运行状态（可选）。</td></tr>
+</table>
+
+<h2>九、政策更新</h2>
+<p>本政策可能因功能调整或法规变化而更新。更新后我们会在本页面发布新版本并修改"生效日期"；涉及处理目的、信息类型等重大变更时，我们会通过客户端内公告或单位内部通知告知你。继续使用即表示你接受更新后的政策。</p>
+
+<h2>十、联系我们</h2>
+<p>个人信息处理者：<strong>梦百合家居科技股份有限公司</strong><br>
+地址：江苏省南通市如皋市<br>
+个人信息保护负责人联系方式：<a href="mailto:privacy@mlily.com">privacy@mlily.com</a></p>
+<p>如你对我们的答复不满意，或认为我们的处理行为损害了你的合法权益，可以向网信、工信、公安等监管部门投诉举报，也可以向有管辖权的人民法院提起诉讼。</p>
+
+<footer>
+  HK安全接入 · 移动应用备案号 苏ICP备13014367号-15A ·
+  <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a><br>
+  本页面为隐私政策正式文本，最后更新于 2026 年 12 月 8 日。
+</footer>
+
+</main>
+</body>
+</html>
